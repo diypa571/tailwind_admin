@@ -1,236 +1,34 @@
 <!DOCTYPE html>
-<html lang="en">
+
+<html lang="sv">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link href="css/tailwind.min.css" rel="stylesheet">
-<link href="css/style.css" rel="stylesheet">
-<link href="https://use.fontawesome.com/releases/v5.3.1/css/all.css" rel="stylesheet">
-<script type="text/javascript" src="js/script.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.8.0/Chart.bundle.min.js" integrity="sha256-xKeoJ50pzbUGkpQxDYHD7o7hxe0LaOGeguUidbq6vis=" crossorigin="anonymous"></script>
-</head>
-<body>
-
-
-  <!-- The sidebar & navigation-->
-<div class="sidebar bg-gray-900"><!-- Start of the sidebar and the navigation-->
-
-    <div class="globalNav" id="globalNavEl">   <!-- Start of the navigation-->
-        <a href="index.html" class="active text-white"><i class="text-5xl fab fa-slideshare mt-2"></i>ADMIN</a>
-        <a href="gallery.html">  <i class="far fa-image"></i>  Gallery </a>
-        <a href="calender.html">  <i class="far fa-calendar-alt"></i> Calender </a>
-        <a href="tables.html">  <i class="fas fa-table"></i> Tables </a>
-        <a href="form.html">  <i class="fas fa-edit"></i> Forms </a>
-        <a href="buttons.html">   <i class="far fa-circle nav-icon"></i> Buttons </a>
-        <a href="sliders.html"> <i class="far fa-circle nav-icon"></i> Sliders </a>
-        <a href="modals.html">  <i class="far fa-circle nav-icon"></i> Modals</a>
-        <a href="navbar.html"> <i class="far fa-circle nav-icon"></i> Navbar</a>
-        <a href="grid.html"> <i class="far fa-circle nav-icon"></i> Grid </a>
-        <a href="blank.html"> <i class="far fa-circle nav-icon"></i> Blank </a>
-        <a href="accordion.html"> <i class="far fa-circle nav-icon"></i> Accordion</a>
-
-        <a href="javascript:void(0);" class="icon" id="barLink">
-          <i class="fa fa-bars text-white mt-4 text-4xl"></i>
-        </a>
-
-    </div> <!-- End of the navigation-->
-
-</div> <!--End of the sidebar and the navigation-->
-
-
-
-
-<!-- The content will be the main section for all the dashboard content-->
-<div class="content">  <!-- Start of Content-->
-
-
-
-
-<!--Start of the top section-->
-<!--Start of the top section-->
-<!--Start of the top section-->
-<div class=" rounded-sm sticky bg-gray-200 p-1">
-<div class="flex flex-row items-center">
-
-<div class="flex-shrink"> <!--Left Side-->
-<div class="relative   my-2">
-
-<span class="flex relative mx-auto max-w-md"> <!--Search-->
-<input class="border-1   h-12 w-24 md:w-auto   rounded-md focus:outline-none   text-black text-lg shadow " type="search" name="search" placeholder=" Search" />
-<i class="fas fa-search rounded-sm p-2 ml-1 text-3xl border-1 bg-gray-100 shadow "></i>
-</span>  <!--End of Search-->
-
-</div>
-</div>  <!--End of the Left Side-->
-
-
-
-<div class="flex-1 text-right md:text-right"> <!--Right Side-->
-<div class="group inline-block">
-
-
-
-
-<button class="outline-none focus:outline-none bg-gray-200  border-1 shadow py-1 rounded-sm flex items-center min-w-32" >
-<span class="font-semibold flex-1"> <i class="fas fa-user text-4xl"></i>  <i class="fas fa-caret-down text-green-400 animate-ping text-3xl"></i>  </span>
-</button>
-<ul class="text-left bg-white border rounded-sm transform scale-0 group-hover:scale-100 absolute ease-in-out origin-top min-w-32">
-<li class="px-3 py-1 hover:bg-gray-100 m-2"><a href="#"> <i class="fas fa-cogs"></i> Settings</a></li>
-<li class="px-3 py-1 hover:bg-gray-100 m-2"><a href="#"><i class="fas fa-users-cog"></i> Profile</a></li>
-<li class="px-3 py-1 hover:bg-gray-100 m-2"><a href="#"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
-
-</ul>
-</div>
-</div> <!--End of the Right Side-->
-
-</div>
-</div> <!--End of the top section-->
- <!--End of the top section-->
- <!--End of the top section-->
- <!--End of the top section-->
- <!--End of the top section-->
-
-
-
-<div class="mx-1 p-4 hidden">
- <h2 class="text-4xl">Dashboard <i class="fas fa-tachometer-alt"></i> </h2>
-<div class="grid grid-cols-3 gap-4">
-<div class="bg-gray-900 rounded-sm">1</div>
-<div class="bg-gray-900 rounded-sm">2</div>
-<div class="bg-gray-900 rounded-sm">3</div>
-</div>
-</div>
-
-
-
-
-<!-- Start Responsive grid -->
-<div class="w-max-screen-xl p-1">
-<h2 class="text-4xl bg-gray-100 p-4 border-bottom rounded-sm">Dashboard <i class="fas fa-tachometer-alt"></i> </h2>
-
-<div class="flex flex-wrap"> <!-- Flex -->
- <div class="w-full sm:w-1/2 lg:w-1/3 flex flex-col"> <!-- Col 1-->
-<!--grid content div 1-->
-<div class="flex-1 px-10 py-12 m-1 bg-yellow-500 rounded-sm">
- <p> <i class="far fa-comments text-5xl"></i> <span class="text-5xl">Comments </span>   </p>
-Lorem ipsum dolor sit amet. <hr />
-<!--Button-->
-<button class="bg-blue-100 hover:bg-yellow-400  font-bold py-2 px-4 border-b-4 border-yellow-700 hover:border-yellow-300">Call to action</button>
-</div>
- </div>
-
-<div class="w-full sm:w-1/2 lg:w-1/3 flex flex-col"> <!-- Col 2-->
-<div class="flex-1 px-10 py-12  m-1 p-4  bg-green-500 rounded-sm">
-  <p> <i class="fas fa-chart-line text-5xl"></i> <span class="text-5xl"> Bounce Rate </span>   </p>
-Lorem ipsum dolor sit amet<hr />
-<!--Button-->
-<button class="bg-blue-100 hover:bg-green-400  font-bold py-2 px-4 border-b-4 border-green-700 hover:border-green-300">Call to action</button>
-</div>
- </div>
-
- <div class="w-full sm:w-1/2 lg:w-1/3 flex flex-col"> <!-- Col 2-->
-  <div class="flex-1 px-10 py-12  m-1 p-4  bg-blue-500 rounded-sm">
-    <p> <i class="fas fa-cart-plus text-5xl"></i> <span class="text-5xl"> New Orders </span>   </p>
-  Lorem ipsum dolor sit amet<hr />
-  <!--Button-->
-  <button class="bg-blue-100 hover:bg-blue-400  font-bold py-2 px-4 border-b-4 border-blue-700 hover:border-blue-300">Call to action</button>
-  </div>
-   </div>
-
-
-</div>
-</div>
-<!-- End  Responsive grid -->
-
-
-
-
-
-<section class="flex flex-wrap">       <!--/Report section -->
-<div class="w-full md:w-1/2 xl:w-1/2 p-2">
-    <!--Report Card-->
-    <div class="bg-blue-400 border-b-4 border-blue-600 rounded-lg shadow-xl p-5">
-        <div class="flex flex-row items-center">
-            <div class="flex-shrink pr-4">
-                <div class="rounded-full p-5 bg-blue-600"><i class="fa fa-wallet fa-2x fa-inverse"></i></div>
-            </div>
-            <div class="flex-1 text-right md:text-center">
-                <h5 class="font-bold uppercase text-gray-100">This week</h5>
-                <h3 class="font-bold text-3xl">$0.1 <span class="text-gray-100"><i class="fas fa-caret-up"></i></span></h3>
-            </div>
-        </div>
-    </div>
-    <!--/Report Card-->
-</div>
-
-<div class="w-full md:w-1/2 xl:w-1/2 p-6">
-          <!--Report Card-->
-    <div class="bg-pink-100 border-b-4 border-pink-500 rounded-lg shadow-xl p-5">
-        <div class="flex flex-row items-center">
-            <div class="flex-shrink pr-4">
-                <div class="rounded-full p-5 bg-pink-600"><i class="fas fa-file-invoice-dollar fa-2x"></i></div>
-            </div>
-            <div class="flex-1 text-right md:text-center">
-                <h5 class="font-bold uppercase text-gray-600">Total Users</h5>
-                <h3 class="font-bold text-3xl">249 <span class="text-pink-500"><i class="fas fa-exchange-alt"></i></span></h3>
-            </div>
-        </div>
-    </div>
-    <!--/Report Card-->
-</div>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Översikt | Livi</title>
+<script src="js/theme.js"></script>
+<link href="css/tailwind.min.css" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet"/>
+<link href="css/themes.css" rel="stylesheet">
+<link href="https://use.fontawesome.com/releases/v5.3.1/css/all.css" rel="stylesheet"/>
+<script defer="" src="js/script.js"></script>
+<meta content="diypa571" name="author"/></head>
+<body class="dashboard-page" data-page="index"><a class="skip-link" href="#main-content">Hoppa till innehållet</a>
+<aside aria-label="Huvudmeny" class="sidebar" data-sidebar=""></aside>
+<main class="content" id="main-content" tabindex="-1">
+<header class="topbar" data-title="Översikt" data-topbar=""></header>
+<div class="dashboard-wrap">
+<section class="welcome"><div><span class="eyebrow"><i aria-hidden="true" class="fas fa-bolt"></i> DIN ARBETSYTA</span><h1>Välkommen tillbaka<span aria-hidden="true"> ✨</span></h1><p>Här får du en snabb överblick över din arbetsyta.</p></div><a class="primary-button" href="form.html">Utforska formulär <span>↗</span></a></section>
+<section class="overview-heading"><div><span class="section-kicker">EN SNABB ÖVERBLICK</span><h2>Din översikt</h2><p>Allt du behöver, samlat på ett ställe.</p></div><span class="period"><i aria-hidden="true" class="far fa-calendar-alt"></i> Din arbetsyta</span></section>
+<section aria-label="Genvägar" class="stat-grid">
+<a class="stat-card" href="tables.html"><span class="stat-icon purple"><i aria-hidden="true" class="fas fa-table"></i></span><span aria-hidden="true" class="stat-arrow">↗</span><span class="stat-label">STRUKTURERA</span><strong>Tabeller</strong><span class="stat-description">Samla och visa information</span></a>
+<a class="stat-card" href="form.html"><span class="stat-icon blue"><i aria-hidden="true" class="far fa-edit"></i></span><span aria-hidden="true" class="stat-arrow">↗</span><span class="stat-label">SKAPA</span><strong>Formulär</strong><span class="stat-description">Fält för dina arbetsflöden</span></a>
+<a class="stat-card" href="calender.html"><span class="stat-icon pink"><i aria-hidden="true" class="far fa-calendar-alt"></i></span><span aria-hidden="true" class="stat-arrow">↗</span><span class="stat-label">PLANERA</span><strong>Kalender</strong><span class="stat-description">Få en överblick över tiden</span></a>
+<a class="stat-card" href="gallery.html"><span class="stat-icon mint"><i aria-hidden="true" class="far fa-image"></i></span><span aria-hidden="true" class="stat-arrow">↗</span><span class="stat-label">UPPTÄCK</span><strong>Galleri</strong><span class="stat-description">Visa dina bilder på ett ställe</span></a>
 </section>
-
-
-
-
-
-
-<div class="w-full p-2">
-<!--Graph Card-->
-<div class="bg-white border-transparent rounded-lg shadow-xl">
-    <div class="bg-gray-600 uppercase text-gray-100 border-b-2 border-gray-300 rounded-tl-lg rounded-tr-lg p-2">
-        <h5 class="font-bold uppercase"> <i class="fas fa-chart-line text-5xl"></i> Graph</h5>
-    </div>
-    <div class="p-5">
-        <canvas id="chartjs-7" class="chartjs" width="undefined" height="undefined"></canvas>
-        <script type="text/javascript" src="js/graph1.js"></script>
-      </div>
+<div class="dashboard-columns"><section class="panel explore"><div class="panel-heading"><div><span class="section-kicker">BYGG DIN ARBETSYTA</span><h2>Kom igång</h2><p>Utforska delarna som gör jobbet lite enklare.</p></div><span aria-hidden="true" class="panel-sparkle">✳</span></div><div class="quick-list"><a href="buttons.html"><span class="quick-icon purple"><i aria-hidden="true" class="far fa-hand-pointer"></i></span><span><strong>Knappar</strong><small>Hitta rätt knapp för varje tillfälle</small></span><b>→</b></a><a href="accordion.html"><span class="quick-icon blue"><i aria-hidden="true" class="fas fa-bars"></i></span><span><strong>Accordion</strong><small>Organisera innehåll på ett smidigt sätt</small></span><b>→</b></a><a href="grid.html"><span class="quick-icon pink"><i aria-hidden="true" class="fas fa-th"></i></span><span><strong>Rutnät</strong><small>Skapa struktur med flexibla layouter</small></span><b>→</b></a></div></section><aside class="panel inspiration"><span class="eyebrow"><i aria-hidden="true" class="fas fa-magic"></i> ENKLARE TILLSAMMANS</span><div class="inspiration-art"><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="art-center"><i aria-hidden="true" class="fas fa-layer-group"></i></div><span aria-hidden="true" class="art-star star-one">✦</span><span aria-hidden="true" class="art-star star-two">✳</span><span aria-hidden="true" class="art-star star-three">✦</span></div><h2>Mer plats för det<br/><span>som spelar roll.</span></h2><p>En genomtänkt arbetsyta hjälper dig att fokusera på nästa steg.</p><a href="blank.html">Utforska arbetsytan <span>→</span></a></aside></div>
+<footer class="dashboard-footer" data-footer=""></footer>
 </div>
-<!--/Graph Card-->
-</div>
-
-
-
-
-<!--Alterts-->
-<!--Alterts-->
-<!--Alterts-->
-<section class="p-2">
-<div class="w-full px-6 py-3 rounded-sm border text-green-800 bg-green-400 border-green-500" role="alert">This is a primary alert. Use it anywhere!</div>
-<div class="w-full px-6 py-3 rounded-sm border text-blue-800 bg-blue-400 border-blue-500" role="alert">This is a secondary alert. Use it some places!</div>
-<div class="w-full px-6 py-3 rounded-sm border text-red-800 bg-red-400 border-red-500" role="alert">This is a danger alert. Use it places the user shouldn't be!</div>
-<div class="w-full px-6 py-3 rounded-sm border text-yellow-800 bg-yellow-400 border-yellow-500" role="alert">This is a warning alert. Use it where the user should take caution!</div>
-<div class="w-full px-6 py-3 rounded-sm border text-indigo-800 bg-indigo-400 border-indigo-500" role="alert">This is a info alert. Use it for cool tips!</div>
-<div class="w-full px-6 py-3 rounded-sm border text-gray-800 bg-gray-200 border-gray-300" role="alert">This is a light alert. Don't use this in dark mode!</div>
-<div class="w-full px-6 py-3 rounded-sm border text-black bg-gray-700 border-gray-800" role="alert">This is a dark alert. Use it in dark mode!</div>
-</section>
-<!--/ Alterts-->
-<!--/ Alterts-->
-<!--/ Alterts-->
-
-
-
-<footer class="w-max-screen-xl p-1">
-<div class="text-1xl text-center bg-gray-200 p-4 border-bottom">Developed by Diypa571@gmail.com</div>
-</footer>
-
-
-
-</div> <!-- End of Content-->
-
-
-
-
-
-</body>
+</main>
+<div aria-live="polite" class="toast" hidden="" role="status"></div></body>
 </html>
+

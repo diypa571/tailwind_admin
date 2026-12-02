@@ -1,39 +1,29 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sv">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="diypa571">
+  <meta name="description" content="Livi – en samlad arbetsyta med moderna komponenter, skapad av diypa571.">
+  <title>Sidan hittades inte | Livi</title>
+  <script src="js/theme.js"></script>
 <link href="css/tailwind.min.css" rel="stylesheet">
-<link href="css/style.css" rel="stylesheet">
-<link href="https://use.fontawesome.com/releases/v5.3.1/css/all.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+<link href="css/themes.css" rel="stylesheet">
+  <link href="https://use.fontawesome.com/releases/v5.3.1/css/all.css" rel="stylesheet">
+  <script defer src="js/script.js"></script>
 </head>
-<body class="bg-gray-900">
-
-
-<!-- Start Responsive grid -->
-<div class=" container mx-auto p-4 mt-10  bg-white shadow-md rounded  mb-4">
-
-    <div class="shadow-2xl w-full px-6 py-3 rounded-sm border text-gray-900 bg-gray-400" role="alert">
-    <h1 class="text-4xl text-center text-5xl py-10 text-gray-900">  Oops!   </h1>
-    <h2 class="text-4xl text-center text-4xl">   404 Not Found   </h2>
-
-    <h3 class="my-10 text-4xl text-center text-4xl  py-2 px-4 border-b-4 border-red-700">
-         Sorry the requested page not found!
-        </h3>
+<body class="dashboard-page" data-page="404">
+  <a class="skip-link" href="#main-content">Hoppa till innehållet</a>
+  <aside class="sidebar" aria-label="Huvudmeny" data-sidebar></aside>
+  <main class="content" id="main-content" tabindex="-1">
+    <header class="topbar" data-topbar data-title="Sidan hittades inte"></header>
+    <div class="dashboard-wrap page-stack">
+      <section class="welcome"><div><span class="eyebrow"><i class="far fa-compass" aria-hidden="true"></i> 404</span><h1>Sidan hittades inte</h1><p>Länken kan ha ändrats eller sidan kan ha flyttats.</p></div></section>
+<section class="panel empty-state"><span class="error-code" aria-hidden="true">404</span><h2>Vi hittar inte den här sidan</h2><p>Du kan alltid gå tillbaka till översikten och börja därifrån.</p><a class="primary-button" href="index.html">Till översikten</a></section>
+      <footer class="dashboard-footer" data-footer></footer>
     </div>
-
-<div class="text-center my-10">
-
-    <a href="index.html" class="text-center my-10 m-auto bg-blue-500 hover:bg-blue-400 text-white font-bold p-4 border-b-4 border-blue-700 hover:border-blue-500 rounded">
-        Take Me Home
-    </a>
-</div>
-
-
-              </div>
-
-
-
-
+  </main>
+  <div class="toast" role="status" aria-live="polite" hidden></div>
 </body>
 </html>

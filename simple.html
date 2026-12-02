@@ -1,97 +1,29 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sv">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="diypa571">
+  <meta name="description" content="Livi – en samlad arbetsyta med moderna komponenter, skapad av diypa571.">
+  <title>Enkel sida | Livi</title>
+  <script src="js/theme.js"></script>
 <link href="css/tailwind.min.css" rel="stylesheet">
-<link href="css/style.css" rel="stylesheet">
-<link href="https://use.fontawesome.com/releases/v5.3.1/css/all.css" rel="stylesheet">
-<script type="text/javascript" src="js/script.js"></script>
+  <link href="css/style.css" rel="stylesheet">
+<link href="css/themes.css" rel="stylesheet">
+  <link href="https://use.fontawesome.com/releases/v5.3.1/css/all.css" rel="stylesheet">
+  <script defer src="js/script.js"></script>
 </head>
-<body>
-
-  <!-- The sidebar & navigation-->
-<div class="sidebar bg-gray-900"><!-- Start of the sidebar and the navigation-->
-
-    <div class="globalNav" id="globalNavEl">   <!-- Start of the navigation-->
-        <a href="index.html" class="active text-white"><i class="text-5xl fab fa-slideshare mt-2"></i>ADMIN</a>
-        <a href="gallery.html">  <i class="far fa-image"></i>  Gallery </a>
-        <a href="calender.html">  <i class="far fa-calendar-alt"></i> Calender </a>
-        <a href="tables.html">  <i class="fas fa-table"></i> Tables </a>
-        <a href="form.html">  <i class="fas fa-edit"></i> Forms </a>
-        <a href="buttons.html">   <i class="far fa-circle nav-icon"></i> Buttons </a>
-        <a href="sliders.html"> <i class="far fa-circle nav-icon"></i> Sliders </a>
-        <a href="modals.html">  <i class="far fa-circle nav-icon"></i> Modals</a>
-        <a href="navbar.html"> <i class="far fa-circle nav-icon"></i> Navbar</a>
-        <a href="grid.html"> <i class="far fa-circle nav-icon"></i> Grid </a>
-        <a href="blank.html"> <i class="far fa-circle nav-icon"></i> Blank </a>
-        <a href="accordion.html"> <i class="far fa-circle nav-icon"></i> Accordion</a>
-
-        <a href="javascript:void(0);" class="icon" id="barLink">
-          <i class="fa fa-bars text-white mt-4 text-4xl"></i>
-        </a>
-
-    </div> <!-- End of the navigation-->
-
-</div> <!--End of the sidebar and the navigation-->
-
-
-
-
-
-
-
-
-<!-- Start of Content-->
-<div class="content">
-
-
-<!--Start of the dashboard-->
-<div class=" rounded-sm bg-gray-200 p-1">
-<div class="flex flex-row items-center">
-
-<div class="flex-shrink"> <!--Left Side-->
-<div class="relative   my-2">
-
-<span class="flex relative mx-auto max-w-md"> <!--Search-->
-<input class="border-2   h-12 w-24 md:w-auto   rounded-md focus:outline-none   text-black text-lg " type="search" name="search" placeholder=" Search" />
-<i class="fas fa-search rounded-sm p-2 ml-1 text-3xl border-2 bg-gray-100"></i>
-</span>  <!--End of Search-->
-
-</div>
-</div>  <!--End of the Left Side-->
-
-<div class="flex-1 text-right md:text-right"> <!--Right Side-->
-<div class="group inline-block">
-<button class="outline-none focus:outline-none border px-3 py-1 rounded-sm flex items-center min-w-32" >
-<span class="font-semibold flex-1 text-4xl"> <i class="fas fa-user"></i>  <i class="fas fa-caret-down text-green-500"></i>  </span>
-</button>
-<ul class="text-left bg-white border rounded-sm transform scale-0 group-hover:scale-100 absolute ease-in-out origin-top min-w-32">
-<li class="px-3 py-1 hover:bg-gray-100">Settings</li>
-<li class="px-3 py-1 hover:bg-gray-100">Profile</li>
-</ul>
-</div>
-</div> <!--End of the Right Side-->
-
-</div>
-</div> <!--End of the dashboard-->
-
-
-
-
-
-
-
-
-
-
-
-</div> <!-- End of Content-->
-
-
-
-
-
-
+<body class="dashboard-page" data-page="simple">
+  <a class="skip-link" href="#main-content">Hoppa till innehållet</a>
+  <aside class="sidebar" aria-label="Huvudmeny" data-sidebar></aside>
+  <main class="content" id="main-content" tabindex="-1">
+    <header class="topbar" data-topbar data-title="Enkel sida"></header>
+    <div class="dashboard-wrap page-stack">
+      <section class="welcome"><div><span class="eyebrow"><i class="far fa-window-maximize" aria-hidden="true"></i> SIDLAYOUT</span><h1>Enkel sida</h1><p>En avskalad vy med samma struktur som resten av arbetsytan.</p></div></section>
+<section class="panel empty-state"><span class="empty-illustration"><i class="far fa-window-maximize" aria-hidden="true"></i></span><h2>Det börjar med en enkel sida</h2><p>En samlad yta för ditt innehåll, med navigation och genvägar nära till hands.</p><a class="primary-button" href="index.html">Till översikten</a></section>
+      <footer class="dashboard-footer" data-footer></footer>
+    </div>
+  </main>
+  <div class="toast" role="status" aria-live="polite" hidden></div>
 </body>
 </html>

@@ -1,244 +1,58 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sv">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="diypa571">
+  <meta name="description" content="Livi – en samlad arbetsyta med moderna komponenter, skapad av diypa571.">
+  <title>Tabeller | Livi</title>
+  <script src="js/theme.js"></script>
 <link href="css/tailwind.min.css" rel="stylesheet">
-<link href="css/style.css" rel="stylesheet">
-<link href="https://use.fontawesome.com/releases/v5.3.1/css/all.css" rel="stylesheet">
-<script type="text/javascript" src="js/script.js"></script>
-<script src="https://cdn.jsdelivr.net/gh/alpinejs/alpine@v2.x.x/dist/alpine.js" defer></script>
+  <link href="css/style.css" rel="stylesheet">
+<link href="css/themes.css" rel="stylesheet">
+  <link href="https://use.fontawesome.com/releases/v5.3.1/css/all.css" rel="stylesheet">
+  <script defer src="js/script.js"></script>
 </head>
-<body>
-
-
-  <!-- The sidebar & navigation-->
-<div class="sidebar bg-gray-900"><!-- Start of the sidebar and the navigation-->
-
-    <div class="globalNav" id="globalNavEl">   <!-- Start of the navigation-->
-        <a href="index.html" class="active text-white"><i class="text-5xl fab fa-slideshare mt-2"></i>ADMIN</a>
-        <a href="gallery.html">  <i class="far fa-image"></i>  Gallery </a>
-        <a href="calender.html">  <i class="far fa-calendar-alt"></i> Calender </a>
-        <a href="tables.html">  <i class="fas fa-table"></i> Tables </a>
-        <a href="form.html">  <i class="fas fa-edit"></i> Forms </a>
-        <a href="buttons.html">   <i class="far fa-circle nav-icon"></i> Buttons </a>
-        <a href="sliders.html"> <i class="far fa-circle nav-icon"></i> Sliders </a>
-        <a href="modals.html">  <i class="far fa-circle nav-icon"></i> Modals</a>
-        <a href="navbar.html"> <i class="far fa-circle nav-icon"></i> Navbar</a>
-        <a href="grid.html"> <i class="far fa-circle nav-icon"></i> Grid </a>
-        <a href="blank.html"> <i class="far fa-circle nav-icon"></i> Blank </a>
-        <a href="accordion.html"> <i class="far fa-circle nav-icon"></i> Accordion</a>
-
-        <a href="javascript:void(0);" class="icon" id="barLink">
-          <i class="fa fa-bars text-white mt-4 text-4xl"></i>
-        </a>
-
-    </div> <!-- End of the navigation-->
-
-</div> <!--End of the sidebar and the navigation-->
-
-
-
-
-
-
-<!-- The content will be the main section for all the dashboard content-->
-<div class="content">  <!-- Start of Content-->
-
-<!--Start of the top section-->
-<!--Start of the top section-->
-<!--Start of the top section-->
-<div class=" rounded-sm bg-gray-200 p-1">
-<div class="flex flex-row items-center">
-
-<div class="flex-shrink"> <!--Left Side-->
-<div class="relative   my-2">
-
-<span class="flex relative mx-auto max-w-md"> <!--Search-->
-<input class="border-2   h-12 w-24 md:w-auto   rounded-md focus:outline-none   text-black text-lg " type="search" name="search" placeholder=" Search" />
-<i class="fas fa-search rounded-sm p-2 ml-1 text-3xl border-2 bg-gray-100"></i>
-</span>  <!--End of Search-->
-
+<body class="dashboard-page" data-page="tables">
+  <a class="skip-link" href="#main-content">Hoppa till innehållet</a>
+  <aside class="sidebar" aria-label="Huvudmeny" data-sidebar></aside>
+  <main class="content" id="main-content" tabindex="-1">
+    <header class="topbar" data-topbar data-title="Tabeller"></header>
+    <div class="dashboard-wrap page-stack">
+      <section class="welcome"><div><span class="eyebrow"><i class="fas fa-table" aria-hidden="true"></i> DIN ARBETSYTA</span><h1>Tabeller</h1><p>Information som är enkel att hitta, läsa och överblicka.</p></div></section>
+<section class="panel"><div class="panel-heading"><div><span class="section-kicker">EXEMPELDATA</span><h2>Alla objekt <span class="count-badge">4</span></h2><p>En samlad vy över pris, datum och tillgänglighet. Klicka på en kolumnrubrik för att sortera.</p></div></div>
+<div class="table-toolbar">
+  <div class="search-field"><i class="fas fa-search" aria-hidden="true"></i><label class="sr-only" for="table-search">Sök bland objekt</label><input id="table-search" type="search" placeholder="Sök bland objekt…"></div>
+  <div class="table-toolbar-actions">
+    <button class="secondary-button" type="button" id="table-filter-toggle" aria-expanded="false" aria-controls="table-column-filters"><i class="fas fa-filter" aria-hidden="true"></i> Kolumnfilter <span class="count-badge" id="table-filter-count" hidden>0</span></button>
+    <button class="text-link" type="button" id="reset-table-filters" hidden>Rensa filter</button>
+    <p class="muted" id="table-result-count" role="status">4 objekt</p>
+  </div>
 </div>
-</div>  <!--End of the Left Side-->
-
-
-
-<div class="flex-1 text-right md:text-right"> <!--Right Side-->
-<div class="group inline-block">
-<button class="outline-none focus:outline-none border px-3 py-1 rounded-sm flex items-center min-w-32" >
-<span class="font-semibold flex-1"> <i class="fas fa-user text-4xl"></i>  <i class="fas fa-caret-down text-green-400 animate-ping text-3xl"></i>  </span>
-</button>
-<ul class="text-left bg-white border rounded-sm transform scale-0 group-hover:scale-100 absolute ease-in-out origin-top min-w-32">
-<li class="px-3 py-1 hover:bg-gray-100 m-2"><a href="#"> <i class="fas fa-cogs"></i> Settings</a></li>
-  <li class="px-3 py-1 hover:bg-gray-100 m-2"><a href="#"><i class="fas fa-users-cog"></i> Profile</a></li>
-</ul>
+<div class="table-column-filters" id="table-column-filters" role="region" aria-label="Kolumnfilter" hidden>
+  <div class="table-filter-grid">
+    <div class="field"><label for="filter-object">Objekt</label><input id="filter-object" type="search" placeholder="Filtrera objektnamn…" data-column-filter></div>
+    <fieldset class="table-filter-group"><legend>Status</legend><div class="table-filter-options">
+      <label><input type="radio" name="filter-status" value="" checked data-column-filter><span>Alla</span></label>
+      <label><input type="radio" name="filter-status" value="Tillgänglig" data-column-filter><span>Tillgänglig</span></label>
+      <label><input type="radio" name="filter-status" value="Ej tillgänglig" data-column-filter><span>Ej tillgänglig</span></label>
+    </div></fieldset>
+    <fieldset class="table-filter-group"><legend>Pris ($)</legend><div class="table-filter-range">
+      <div class="field"><label for="filter-price-min">Minpris</label><input id="filter-price-min" type="number" min="0" step="any" inputmode="decimal" placeholder="Från" data-column-filter></div>
+      <div class="field"><label for="filter-price-max">Maxpris</label><input id="filter-price-max" type="number" min="0" step="any" inputmode="decimal" placeholder="Till" data-column-filter></div>
+    </div><p class="field-error" id="filter-price-error" role="status" hidden>Minpriset får inte vara högre än maxpriset.</p></fieldset>
+    <fieldset class="table-filter-group"><legend>Datum</legend><div class="table-filter-range">
+      <div class="field"><label for="filter-date-from">Från datum</label><input id="filter-date-from" type="date" data-column-filter></div>
+      <div class="field"><label for="filter-date-to">Till datum</label><input id="filter-date-to" type="date" data-column-filter></div>
+    </div><p class="field-error" id="filter-date-error" role="status" hidden>Från datum får inte vara efter till datum.</p></fieldset>
+  </div>
 </div>
-</div> <!--End of the Right Side-->
-
-</div>
-</div> <!--End of the top section-->
- <!--End of the top section-->
- <!--End of the top section-->
- <!--End of the top section-->
- <!--End of the top section-->
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<!-- This is a  calender component -->
-
-
-
-<!-- Start Responsive grid -->
-<div class="w-max-screen-xl p-1">
-    <h2 class="text-4xl bg-gray-300 p-4 border-bottom rounded-sm">Dashboard <i class="fas fa-tachometer-alt"></i> </h2>
-
-
-
-
-<section class="py-1">
-<div class="w-full xl:w-12/12 mb-12 xl:mb-0 px-4 mx-auto mt-5">
-<div class="relative flex flex-col min-w-0 break-words bg-gray-300 w-full mb-6 shadow-lg rounded ">
-<div class="rounded-t mb-0 px-4 py-3 border-0">
-	<div class="flex flex-wrap items-center">
-	<div class="relative w-full px-4 max-w-full flex-grow flex-1">
-		<h3 class="font-semibold text-base text-blueGray-700">Page Visits</h3>
-	</div>
-	<div class="relative w-full px-4 max-w-full flex-grow flex-1 text-right">
-		<button class="bg-indigo-500 text-white text-xs font-bold uppercase px-3 py-1 rounded outline-none focus:outline-none mr-1 mb-1 ease-linear transition-all duration-150" type="button">
-View more </button>
-	</div>
-	</div>
-</div>
-
-<div class="block w-full overflow-x-auto">
-	<table class="items-center bg-transparent w-full border-collapse ">
-	<thead>
-<tr>
-<th class="px-6 bg-blueGray-50 text-blueGray-500 align-middle border border-solid border-blueGray-100 py-3 text-xs uppercase border-l-0 border-r-0 whitespace-nowrap font-semibold text-left">
-				Item
-			</th>
-<th class="px-6 bg-blueGray-50 text-blueGray-500 align-middle border border-solid border-blueGray-100 py-3 text-xs uppercase border-l-0 border-r-0 whitespace-nowrap font-semibold text-left">
-				Price
-			</th>
-<th class="px-6 bg-blueGray-50 text-blueGray-500 align-middle border border-solid border-blueGray-100 py-3 text-xs uppercase border-l-0 border-r-0 whitespace-nowrap font-semibold text-left">
-			Date
-			</th>
-<th class="px-6 bg-blueGray-50 text-blueGray-500 align-middle border border-solid border-blueGray-100 py-3 text-xs uppercase border-l-0 border-r-0 whitespace-nowrap font-semibold text-left">
-			Availabe
-			</th>
-</tr>
-	</thead>
-
-	<tbody>
-<tr>
-	<th class="border-t-0 px-6 align-middle border-l-0 border-r-0 text-xs whitespace-nowrap p-4 text-left text-blueGray-700 ">
-	Car
-	</th>
-	<td class="border-t-0 px-6 align-middle border-l-0 border-r-0 text-xs whitespace-nowrap p-4 ">
-		$10
-	</td>
-	<td class="border-t-0 px-6 align-center border-l-0 border-r-0 text-xs whitespace-nowrap p-4">
-		2021-11-20
-	</td>
-	<td class="border-t-0 px-6 align-middle border-l-0 border-r-0 text-xs whitespace-nowrap p-4">
-		<i class="fas fa-arrow-up text-emerald-500 mr-4"></i>
-	Yes
-	</td>
-</tr>
-
-<tr>
-	<th class="border-t-0 px-6 align-middle border-l-0 border-r-0 text-xs whitespace-nowrap p-4 text-left text-blueGray-700 ">
-PC
-	</th>
-	<td class="border-t-0 px-6 align-middle border-l-0 border-r-0 text-xs whitespace-nowrap p-4 ">
-		$10
-	</td>
-	<td class="border-t-0 px-6 align-center border-l-0 border-r-0 text-xs whitespace-nowrap p-4">
-		2021-11-20
-	</td>
-	<td class="border-t-0 px-6 align-middle border-l-0 border-r-0 text-xs whitespace-nowrap p-4">
-		<i class="fas fa-arrow-up text-emerald-500 mr-4"></i>
-	Yes
-	</td>
-</tr>
-
-
-
-
-<tr>
-	<th class="border-t-0 px-6 align-middle border-l-0 border-r-0 text-xs whitespace-nowrap p-4 text-left text-blueGray-700 ">
-TV
-	</th>
-	<td class="border-t-0 px-6 align-middle border-l-0 border-r-0 text-xs whitespace-nowrap p-4 ">
-		$10
-	</td>
-	<td class="border-t-0 px-6 align-center border-l-0 border-r-0 text-xs whitespace-nowrap p-4">
-		2021-11-20
-	</td>
-	<td class="border-t-0 px-6 align-middle border-l-0 border-r-0 text-xs whitespace-nowrap p-4">
-		<i class="fas fa-arrow-up text-emerald-500 mr-4"></i>
-	Yes
-	</td>
-</tr>
-
-
-
-<tr>
-	<th class="border-t-0 px-6 align-middle border-l-0 border-r-0 text-xs whitespace-nowrap p-4 text-left text-blueGray-700 ">
-House
-	</th>
-	<td class="border-t-0 px-6 align-middle border-l-0 border-r-0 text-xs whitespace-nowrap p-4 ">
-		$10
-	</td>
-	<td class="border-t-0 px-6 align-center border-l-0 border-r-0 text-xs whitespace-nowrap p-4">
-		2021-11-20
-	</td>
-	<td class="border-t-0 px-6 align-middle border-l-0 border-r-0 text-xs whitespace-nowrap p-4">
-		<i class="fas fa-arrow-up text-emerald-500 mr-4"></i>
-	Yes
-	</td>
-</tr>
-
-
-	</tbody>
-
-	</table>
-</div>
-</div>
-</div>
-
+<div class="table-scroll" role="region" aria-label="Objektlista" tabindex="0"><table class="data-table" data-sortable><caption class="sr-only">Exempelobjekt med pris, datum och tillgänglighet</caption><thead><tr><th scope="col"><button type="button" data-sort="name" data-sort-type="text" data-sort-label="Objekt" aria-label="Sortera efter objekt, stigande">Objekt <span data-sort-indicator aria-hidden="true">↕</span></button></th><th scope="col"><button type="button" data-sort="price" data-sort-type="number" data-sort-label="Pris" aria-label="Sortera efter pris, stigande">Pris <span data-sort-indicator aria-hidden="true">↕</span></button></th><th scope="col"><button type="button" data-sort="date" data-sort-type="date" data-sort-label="Datum" aria-label="Sortera efter datum, stigande">Datum <span data-sort-indicator aria-hidden="true">↕</span></button></th><th scope="col"><button type="button" data-sort="status" data-sort-type="text" data-sort-label="Status" aria-label="Sortera efter status, stigande">Status <span data-sort-indicator aria-hidden="true">↕</span></button></th></tr></thead><tbody id="table-body"><tr><th scope="row"><span class="table-item"><span class="quick-icon purple"><i class="fas fa-car" aria-hidden="true"></i></span>Car</span></th><td data-sort-value="10">$10</td><td><time datetime="2021-11-20">2021-11-20</time></td><td><span class="badge mint">Tillgänglig</span></td></tr><tr><th scope="row"><span class="table-item"><span class="quick-icon blue"><i class="fas fa-desktop" aria-hidden="true"></i></span>PC</span></th><td data-sort-value="1250">$1,250</td><td><time datetime="2023-02-15">2023-02-15</time></td><td><span class="badge mint">Tillgänglig</span></td></tr><tr><th scope="row"><span class="table-item"><span class="quick-icon pink"><i class="fas fa-tv" aria-hidden="true"></i></span>TV</span></th><td data-sort-value="250">$250</td><td><time datetime="2022-07-08">2022-07-08</time></td><td><span class="badge pink">Ej tillgänglig</span></td></tr><tr><th scope="row"><span class="table-item"><span class="quick-icon mint"><i class="fas fa-home" aria-hidden="true"></i></span>House</span></th><td data-sort-value="250000">$250,000</td><td><time datetime="2020-05-12">2020-05-12</time></td><td><span class="badge mint">Tillgänglig</span></td></tr></tbody></table></div>
+<div class="empty-state compact" id="table-empty" hidden><span class="stat-icon purple"><i class="fas fa-search" aria-hidden="true"></i></span><h3>Inga objekt hittades</h3><p>Ändra din sökning eller dina kolumnfilter för att visa fler objekt.</p><button class="secondary-button" type="button" id="clear-search">Rensa sökning och filter</button></div>
 </section>
-
-
-
-
-
-<footer class="w-max-screen-xl p-1">
-<div class="text-1xl text-center bg-gray-200 p-4 border-bottom">Developed by Diypa571@gmail.com</div>
-</footer>
-
-
-
-</div> <!-- End of Content-->
-
-
-
-
-
+      <footer class="dashboard-footer" data-footer></footer>
+    </div>
+  </main>
+  <div class="toast" role="status" aria-live="polite" hidden></div>
 </body>
 </html>
